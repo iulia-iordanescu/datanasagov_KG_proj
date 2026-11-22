@@ -118,3 +118,4 @@ ab33f184-95f4-4f33-8f3d-c4a09ec525d3,ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP020 RD
 ab33f184-95f4-4f33-8f3d-c4a09ec525d3,ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP020 RDR-INFLDSTR V1.0,Dataset,HAS_VERSION,V1.0,Version,version V1.0,1,claude-opus-5.5,"1, 16"
 ab33f184-95f4-4f33-8f3d-c4a09ec525d3,V1.0,Version,ALSO_KNOWN_AS,first version,Version,This version V1.0 is the first version of this dataset,1,claude-opus-5.5,"10, 12, 20, 23"
 ab33f184-95f4-4f33-8f3d-c4a09ec525d3,ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP020 RDR-INFLDSTR V1.0,Dataset,REVISED_AFTER,September 2019 PSA/PDS external peer review,Task,Lien corrected dataset after September 2019 PSA/PDS external peer review,1,claude-opus-5.5,"16, 22"
+ab33f184-95f4-4f33-8f3d-c4a09ec525d3,September 2019 PSA/PDS external peer review,Task,HAS_TIME_SPAN,September 2019,Time,September 2019 PSA/PDS external peer review,1,claude-fable-5.2,"12, 21"

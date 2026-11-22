@@ -802,7 +802,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 7 items, 4 tha
 
 ## "SOLVE I Ground Site Data" (pool position 23, id ccbc2b1c-cfa2-4867-9981-a845b91d90ab)
 
-A held-out record, annotated on 2026-11-13 with the rules frozen. 17 items, 5 that may matter.
+A held-out record, annotated on 2026-11-13 with the rules frozen. 16 items, 3 that may matter.
 
 - **Left out:** "ground site" (title, "Ground Site Data", and notes, "the ground site data")
   - **Rule:** What counts as a fact, rule 9: "A ground truth triple needs a subject and an object the record names"
@@ -811,12 +811,6 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 17 items, 5 th
 - **Left out:** "campaign", "multi-program effort" and "experiment" (notes, "The SOLVE campaign was a NASA multi-program effort", "SOLVE was a two-phase experiment" and "this validation experiment")
   - **Rule:** What counts as a fact, rule 4: "A sentence that says what type of entity an instance refers to ("Kestrel is an imager") gives no ground truth triple: the instance's entity class says it"
   - They say what kind of thing SOLVE is. Its entity class is Mission ("SAGE III Ozone Loss and Validation Experiment (SOLVE)"), whose definition is "a named effort to collect data, from space, from the air, on water or on the ground", the record's own word "effort"; the ground truth schema's Campaign is "carried out as part of a Mission", which the record does not say of SOLVE. "a NASA multi-program effort of" also names what SOLVE belongs to, written as PART_OF (rule 4: "the kind is left out, and the belonging is a ground truth triple"). The record also writes "SOLVE" for its first phase ("the first phase, SOLVE", and "SOLVE featuring 17 total flights" beside "SOLVE II featuring 11 flights"); those passages are written for the phase, "SOLVE I" (rule 23 of *Writing a classed triple*: the title's wording says more).
-- **Left out:** "Atmospheric Effects of Aviation Project (AEAP)" (notes)
-  - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what AEAP is. Its kind word, "Project", fits more than one entity class (a named part of an organization, an Organization, or a named effort to collect data, a Mission), and no reference of rule 1's *A name the record does not explain* names it: the GCMD Providers, Platforms and Instruments keywords (version 25.2) and Wikidata have no entry for it (checked on 2026-11-13). So it gives no PART_OF triple, as the two programs beside it do.
-  - **May matter because:** it is one of the programs SOLVE belonged to.
-- **Left out:** "Earth Observing System (EOS)" (notes)
-  - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what the Earth Observing System is, and its kind word, "System", fits no single entity class, as in the record "HIRDLS/Aura Level 3 Geopotential Height 1deg Lat Zonal Fourier Coefficients V007 (H3ZFCGPH)". Wikidata's Earth Observing System (Q1277644), also named "EOS", is a "program of NASA comprising a series of artificial satellite missions and scientific instruments in Earth orbit", an instance of "science project", a kind that fits both Mission and Organization (https://www.wikidata.org/wiki/Q1277644, checked on 2026-11-13). So it gives no PART_OF triple, and its "Earth" gives no HAS_TARGET triple.
-  - **May matter because:** it is one of the programs SOLVE belonged to.
 - **Left out:** "primary" and "major" (notes, "SOLVE’s primary objective" and "The major goal of SAGE III")
   - **Rule:** What counts as a fact, rule 9: "A word that only says how another fact holds. Such a word gives no ground truth triple, and is taken out of the instance"
 - **Left out:** "during the winter" (notes, "SOLVE took place in the Arctic high-latitude region during the winter")
@@ -856,6 +850,9 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 17 items, 5 th
 - **Left out:** what "Earth" is (notes, inside the name "NASA’s Earth Science Enterprise (ESE)")
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Earth is. Its entity class, CelestialBody, is written ("NASA’s Earth Science Enterprise (ESE)" HAS_TARGET "Earth", by rule 2's *A fact inside a name*), by rule 1's *A name the record does not explain*.
   - The reference: PDS4 context product urn:nasa:pds:context:target:planet.earth, "Earth", of type Planet (https://pds.nasa.gov/data/pds4/context-pds4/target/planet.earth_1.1.xml, checked on 2026-11-13).
+- **Left out:** "total" (notes, "SOLVE featuring 17 total flights")
+  - **Rule:** What counts as a fact, rule 9: "A word that only says how another fact holds. Such a word gives no ground truth triple, and is taken out of the instance"
+  - HAS_NUMBER_OF "17 flights" is written; "total" says only that the count is summed over the aircraft.
 
 ## "HIRDLS/Aura Level 3 Geopotential Height 1deg Lat Zonal Fourier Coefficients V007 (H3ZFCGPH)" (pool position 24, id 77a0cb5f-7d69-4f13-aeb1-ce1378d7f1a9)
 
@@ -914,7 +911,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 17 items, 5 th
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Sentinel-1 is. Its entity class, Platform, is written (FROM_PLATFORM "Sentinel-1"), by rule 1's *A name the record does not explain*.
   - The list: GCMD Platforms keywords (version 25.2), "Sentinel-1" (checked on 2026-11-11).
 - **Left out:** "associated" (notes, "water classification and associated confidence layers")
-  - **Rule:** What counts as a fact, rule 9: "A word that only says how another fact holds. Such a word gives no ground truth triple, and is taken out of the instance". "associated" says only how the fact HAS_ANCILLARY_DATA "confidence" holds, as in the record at pool position 7.
+  - **Rule:** What counts as a fact, rule 9: "A word that only says how another fact holds. Such a word gives no ground truth triple, and is taken out of the instance". "associated" says only how the fact HAS_ANCILLARY_DATA "confidence layer" holds, as in the record at pool position 7.
 - **Left out:** "OPERA" as the developer of the dataset (title; notes, "Dynamic OPERA Surface Water Extent" and "The OPERA DSWx-S1 product")
   - **Rule:** What counts as a fact, rule 2: "When the naming states more than one predicate, or none, the name's words give no ground truth triple" (*A fact inside a name*). The title and the product's name hold the word "OPERA", and no passage says that OPERA developed, produced or provides the dataset. An organization's name in a dataset's name could mean that the organization developed the dataset, provides it or sponsored it, and naming does not settle which: "A relationship that naming does not state (that one thing funded, developed, provided or sponsored the other) is never read from a name". Until 2026-11-12 the ground truth had the record's dataset DEVELOPED_BY_PARTY "OPERA" (Organization), with the source text "OPERA" (found by both audits of 2026-11-12).
   - The six ground truth triples about OPERA and the Satellite Needs Working Group stay, since the record states each of them: "OPERA" INFORMED_BY "Satellite Needs Working Group (SNWG)", the group's PART_OF "U.S. Government", its two HAS_PURPOSE and its HAS_TARGET "Earth", and "U.S. Government" BASED_IN "U.S.". No chain of ground truth triples links them to the record's id any more, and the record states no fact that would (guidelines, *Finishing a record*: "add that fact only if the record states it"). The same holds for the four ground truth triples about "Peter Minnett" in the record at pool position 4.
@@ -988,8 +985,8 @@ A tuning record, annotated on 2026-11-13 with the rules frozen. 9 items, 2 that 
   - The type words are the record's own words for the entity classes written: HI-1 and SECCHI are Instruments, and STEREO is a Mission. The GCMD Instruments keywords (version 25.2) also have "SECCHI", under Ultraviolet Instruments (https://cmr.earthdata.nasa.gov/kms/concepts/concept_scheme/instruments?format=csv, checked on 2026-11-13).
 - **Left out:** "are identical suites of remote sensing instruments" (notes, "The SECCHI on the two STEREO spacecraft are identical suites of remote sensing instruments")
   - **Rule:** What counts as a fact, rule 4: "A sentence that says what type of entity an instance refers to ("Kestrel is an imager") gives no ground truth triple: the instance's entity class says it"
-  - **May matter because:** it says that both STEREO spacecraft carry the same suite.
-  - "suites of instruments" says what kind of thing SECCHI is, which its entity class, Instrument, already says. "remote sensing" names the way it measures, written as USES_TECHNIQUE "remote sensing", as "Radio Science" is in the record "ROSETTA-ORBITER 67P RSI 1/2/3 COMET ESCORT 4 1149 V1.0". "identical" compares the suites on the two craft, which the record does not tell apart by name (rule 9: "A ground truth triple needs a subject and an object the record names.").
+  - **May matter because:** it says that both STEREO spacecraft carry the same suite, and that the suite measures by remote sensing.
+  - "suites of remote sensing instruments" says what type of entity SECCHI is, which its entity class, Instrument, already says. USES_TECHNIQUE ("was collected using this Technique") is a fact of data, not of an instrument, so "remote sensing" gives no ground truth triple here, as in the record "CALIPSO Lidar Level 2 Vertical Feature Mask (VFM), V5-00". "identical" compares the suites on the two craft, which the record does not tell apart by name (rule 9: "A ground truth triple needs a subject and an object the record names.").
 - **Left out:** "Heliospheric" and "Coronal" (notes, inside the names "Heliospheric Imager-1 (HI-1)" and "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)")
   - **Rule:** What counts as a fact, rule 2: "Rule 1 (only what the record states) decides what a name's words state, as it does for all other words."
   - **May matter because:** they say that SECCHI observes the Sun's corona as well as the heliosphere.
@@ -1093,7 +1090,7 @@ A tuning record, annotated on 2026-11-13 with the rules frozen. The record repea
 A tuning record, annotated on 2026-11-13 with the rules frozen. Its describes class is WebTool, the entity class of the thing the title names, a gateway to photographs; the notes describe a gazetteer of planetary names instead (the first item). 7 items, 3 that may matter.
 
 - **Left out:** the title's "Gateway to Astronaut Photography of Earth" against the notes' "This gazetteer contains detailed information about all names of topographic and albedo features on planets and satellites" (title and notes), as a conflict to correct
-  - **Rule:** Finishing a record, *A record that contradicts itself*: "write what each passage states (rule 1 of What counts as a fact), and correct neither from outside knowledge." Both are written: HAS_TARGET "Earth" from the title, and the two HAS_VARIABLE and four HAS_TARGET triples of the gazetteer from the notes, all for the thing the title names ("This gazetteer" is the catalog entry, rule 23 of *Writing a classed triple*, *The title's instance*).
+  - **Rule:** Finishing a record, *A record that contradicts itself*: "write what each passage states (rule 1 of What counts as a fact), and correct neither from outside knowledge." Both are written: HAS_TARGET "Earth" from the title, and the two HAS_VARIABLE triples of the gazetteer from the notes, for the thing the title names ("This gazetteer" is the catalog entry, rule 23 of *Writing a classed triple*, *The title's instance*). The eight HAS_TARGET triples of "planets", "satellites", "planetary ring systems" and "planetary ring-gap systems" have the two Variables, "information about names of topographic features" and "information about names of albedo features", as their subjects, since Variable is a standalone entity class (rule 19 of *Writing a classed triple*, *Whose fact it is*).
   - **May matter because:** my reading, not checked: the notes look copied from another catalog entry, a gazetteer of the names of features on planets and satellites; the record's maintainer should be told.
 - **Left out:** "Planetary nomenclature, like terrestrial nomenclature, is used to uniquely identify a feature on the surface of a planet or satellite so that the feature can be easily located, described, and discussed." (notes)
   - **Rule:** Writing a classed triple, rule 21: "A statement that only explains a concept (what a term means, how a quantity behaves in general, which methods are in common use) and is about nothing so connected gives no ground truth triple"
@@ -1425,7 +1422,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 12 items, 6 th
   - **Rule:** What counts as a fact, rule 10: "Take out "latest", "current", "now", "then available", and words like them."
 - **Left out:** "Cirrus Phase II" (title) as a wording of its own
   - **Rule:** Writing a classed triple, rule 23: "When a record names the same entity more than once, in different words, use the wording the first of the four tests below picks, in every ground truth triple"
-  - The title's "Cirrus Phase II" and the notes' "a second cirrus IFO in southeastern Kansas (November 13 - December 7, 1991)" name one period: the record's dataset was collected "from 13 Nov 1991 to07 Dec 1991", the dates of the second cirrus period. Test 1 ties, and test 2 picks the notes' wording, which states the period's facts with words for them: HAS_MISSION_PHASE "second cirrus IFO". The entity class of the four periods is MissionPhase, from the title's word "Phase" (rule 1). The ground truth schema's Campaign ("a named period of field measurements …") fits the notes' "intensive field-observation periods" as well, and no predicate of the ground truth schema links a dataset to a Campaign.
+  - The title's "Cirrus Phase II" and the notes' "a second cirrus IFO in southeastern Kansas (November 13 - December 7, 1991)" name one period: the record's dataset was collected "from 13 Nov 1991 to07 Dec 1991", the dates of the second cirrus period. Test 1 ties, and test 2 picks the notes' wording, which states the period's facts with words for them: FROM_CAMPAIGN "second cirrus IFO". The entity class of the four periods is Campaign ("a named period of field measurements from balloons, aircraft, ships or the ground, carried out as part of a Mission"), from the notes' words "intensive field-observation periods", as the deployments of the records "ARCTAS Model Data" and "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" are, and the record's dataset is joined to its period by FROM_CAMPAIGN ("was collected during this Campaign").
 - **Left out:** "cirrus" and "marine stratocumulus" as facts of the periods (notes, inside "a cirrus IFO", "a marine stratocumulus IFO", "a second cirrus IFO" and "a second marine stratocumulus IFO")
   - **Rule:** What counts as a fact, rule 2: "When the naming states more than one predicate, or none, the name's words give no ground truth triple" (*A fact inside a name*)
   - Naming a period with a kind of cloud states no predicate of the ground truth schema: HAS_TARGET is for a CelestialBody.
@@ -1482,7 +1479,7 @@ A tuning record, annotated on 2026-11-13 with the rules frozen. The record repea
 
 ## "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (pool position 43, id cd62b985-b784-4df3-a0d0-cb9a5725349f)
 
-A tuning record, annotated on 2026-11-13 with the rules frozen. Its title is read as the titles of the tuning record "VG1 J/S/SS PWS EDITED SPECTRUM ANALYZER FULL RES V1.0" (pool position 16) and the held-out record "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (pool position 92) are: "VG2" is Voyager 2, and the target's code begins the name the notes give. 11 items, 3 that may matter.
+A tuning record, annotated on 2026-11-13 with the rules frozen. Its title is read as the titles of the tuning record "VG1 J/S/SS PWS EDITED SPECTRUM ANALYZER FULL RES V1.0" (pool position 16) and the held-out record "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (pool position 92) are: "VG2" is Voyager 2, and the target's code begins the name the notes give. 12 items, 4 that may matter.
 
 - **Left out:** "best available" (notes, "the best available values")
   - **Rule:** What counts as a fact, rule 10: "Take out "latest", "current", "now", "then available", and words like them."
@@ -1516,8 +1513,12 @@ A tuning record, annotated on 2026-11-13 with the rules frozen. Its title is rea
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record's own kind word, "experiment", fits more than one entity class. Its entity class, Instrument, is written (ACQUIRED_BY_INSTRUMENT "Voyager 2 plasma experiment", of the record's dataset and of the observed spectra, and ABOARD "Voyager 2"), by rule 1's *A name the record does not explain*. The name stays whole, as "Rosetta Orbiter ALICE UV Spectrometer" does in the record "ROSETTA-ORBITER 67P/CAL ALICE 2 ESC1 V1.0" (rule 17 of *Writing a classed triple*, *A platform in an instrument's name*): the notes never write the instrument without the craft's name, and the title's "PLS" is a shorter wording of it.
   - The list: PDS4 context product urn:nasa:pds:context:instrument:vg2.pls, "Plasma Science Experiment for VG2", an instrument of the instrument host Voyager 2, also titled "PLASMA SCIENCE EXPERIMENT", whose earlier identifier is urn:nasa:pds:context:instrument:pls.vg2: "PLS" is its instrument id (https://pds.nasa.gov/data/pds4/context-pds4/instrument/vg2.pls_1.2.xml, checked on 2026-11-13).
 - **Left out:** what "Neptune" is (title, "NEP", and notes, "near Neptune")
-  - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Neptune is. Its entity class, CelestialBody, is written (HAS_TARGET "Neptune"), by rule 1's *A name the record does not explain*; "near Neptune" is written whole as the area the data cover (HAS_SPATIAL_COVERAGE), as "vicinity of Jupiter" is in the record "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1".
+  - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Neptune is. Its entity class, CelestialBody, is written (HAS_TARGET "Neptune"), by rule 1's *A name the record does not explain*.
   - The reference: PDS4 context product urn:nasa:pds:context:target:planet.neptune, "Neptune", of type Planet (https://pds.nasa.gov/data/pds4/context-pds4/target/planet.neptune_1.3.xml, checked on 2026-11-13).
+- **Left out:** "near" (notes, "ion densities, temperatures, and velocities near Neptune") as an area the data cover
+  - **Rule:** Writing a classed triple, rule 19: "A qualifier that is a temporal resolution, an area the data cover, a processing level, a spatial resolution, a country, a time of day, or a target body is a ground truth triple of its own, and is taken out of the instance."
+  - "Neptune" is the target body, written as HAS_TARGET "Neptune", as "Vesta" is in rule 19's example "the average atomic mass on Vesta". The surroundings of Neptune are neither all of the body nor a part of it, so they are no SpatialExtent ("an area the data cover, of the CelestialBody they are about: all of it (global) or part of it"), and "near" gives no ground truth triple of its own.
+  - **May matter because:** it says the values are for the space around Neptune, not for the planet itself.
 
 ## "ROSETTA-ORBITER 67P NAVCAM 2 COMET ESCORT 3 MTP019 V1.0" (pool position 44, id 87c1785c-4218-427d-a502-8ef5c6d7436a)
 
@@ -1639,7 +1640,7 @@ A tuning record, annotated on 2026-11-13 with the rules frozen. The record repea
 
 ## "ARCTAS Model Data" (pool position 49, id 01432301-e0a8-4138-b1a1-ed57954c5fd6)
 
-A tuning record, annotated on 2026-11-13 with the rules frozen. The data set holds model output along the flight tracks of the aircraft of a field mission; most of the notes tell the mission, whose facts are general facts about something the record's dataset relates to (rule 21 of *Writing a classed triple*). 17 items, 7 that may matter.
+A tuning record, annotated on 2026-11-13 with the rules frozen. The data set holds model output along the flight tracks of the aircraft of a field mission; most of the notes tell the mission, whose facts are general facts about something the record's dataset relates to (rule 21 of *Writing a classed triple*). 18 items, 8 that may matter.
 
 - **Left out:** "field campaign" (notes, "ARCTAS was a field campaign") and "mission" (notes, "the Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS) mission")
   - **Rule:** What counts as a fact, rule 4: "A sentence that says what type of entity an instance refers to ("Kestrel is an imager") gives no ground truth triple: the instance's entity class says it"
@@ -1698,6 +1699,10 @@ A tuning record, annotated on 2026-11-13 with the rules frozen. The data set hol
 - **Left out:** what "Earth" is (notes, "earth science models" and "the Earth’s environment and climate")
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Earth is. Its entity class, CelestialBody, is written (HAS_TARGET "earth", of ARCTAS and of Terra, by rule 19 of *Writing a classed triple*), by rule 1's *A name the record does not explain*. The two wordings differ only in capitals, and the first is written (rule 23, *Capitals and punctuation*). The word is taken out of "earth science models" in the purposes of ARCTAS, which are written with "science models", as "Earth's" is taken out of "Earth's Radiation Belts" in the record "BARREL 4G Rate Counter (RCNT) NaI Scintillator Diagnostics, Level 2, 4 s Data".
   - The reference: PDS4 context product urn:nasa:pds:context:target:planet.earth, "Earth", of type Planet (https://pds.nasa.gov/data/pds4/context-pds4/target/planet.earth_1.4.xml, checked on 2026-11-13).
+- **Left out:** "ARCTAS_Model_Data" (notes, "ARCTAS_Model_Data contains") as an identifier of the record's dataset
+  - **Rule:** Writing a classed triple, rule 23: "A wording that differs only in capitals, spaces, hyphens or punctuation is the same wording, not a second one." (*Capitals and punctuation*)
+  - "ARCTAS_Model_Data" differs from the title, "ARCTAS Model Data", only in its underscores, so it is the title's instance in the same wording, and the record gives the dataset no code of its own. The short names "SOLVE1_Ground_Data", "DCOTSS-Radar-Satellite-Data" and "CPEXCV-Dropsondes" of other records differ from their titles in their words, and are written (HAS_IDENTIFIER).
+  - **May matter because:** it is the short name under which the data center lists the product.
 
 ## "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (pool position 50, id 28e8b8fd-4463-4794-b810-44934fd449f6)
 
@@ -2009,7 +2014,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 8 items, none 
 
 ## "VG1 SAT PWS EDITED SPECTRUM ANALYZER 4.0SEC V1.0" (pool position 59, id ef9ab3db-bef3-490f-8e24-0394345c39b6)
 
-A held-out record, annotated on 2026-11-13 with the rules frozen. 15 items, 8 that may matter.
+A held-out record, annotated on 2026-11-13 with the rules frozen. 16 items, 9 that may matter.
 
 - **Left out:** "SAT" (title)
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for"
@@ -2017,7 +2022,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 15 items, 8 th
   - **Question:** Q6 (b).
 - **Left out:** "Jovian" as Jupiter (notes, "in the vicinity of the Jovian magnetosphere")
   - **Rule:** What counts as a fact, rule 9: "A ground truth triple needs a subject and an object the record names"
-  - "Jovian" is an adjective and names no body, as "German" in the record "SOLVE I Ground Site Data". The area is written: HAS_SPATIAL_COVERAGE "vicinity of the Jovian magnetosphere"; "vicinity" stays, since the record does not say the data were obtained inside the magnetosphere (rule 11 of *Writing a classed triple*).
+  - "Jovian" is an adjective and names no body, as "German" in the record "SOLVE I Ground Site Data". The passage gives no ground truth triple (the item on "obtained in the vicinity of the Jovian magnetosphere").
   - **May matter because:** a search by target would need Jupiter.
 - **Left out:** "EDITED", "SPECTRUM ANALYZER" and "4.0SEC" (title) as facts of their own
   - **Rule:** Writing a classed triple, rule 16: "Each fact once, even if the record states it twice or in other words."
@@ -2062,6 +2067,11 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 15 items, 8 th
 - **Left out:** what "Voyager 1" is (title, "VG1", and notes, "the Voyager 1 Plasma Wave Receiver spectrum analyzer")
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Voyager 1 is. Its entity class, Platform, is written (FROM_PLATFORM "Voyager 1", and "Voyager 1 Plasma Wave Receiver spectrum analyzer" ABOARD "Voyager 1"), by rule 1's *A name the record does not explain*.
   - The reference: PDS4 context product urn:nasa:pds:context:instrument_host:spacecraft.vg1, "VOYAGER 1", of type Spacecraft, with the host id "VG1" (https://pds.nasa.gov/data/pds4/context-pds4/instrument_host/spacecraft.vg1_1.5.xml, checked on 2026-11-13).
+- **Left out:** "obtained in the vicinity of the Jovian magnetosphere" (notes)
+  - **Rule:** What counts as a fact, rule 1: "When no entry is clearly about the entity, or when the type of entity it gives fits no entity class or more than one, the name stays unexplained." (*A name the record does not explain*)
+  - **May matter because:** it says where the data were taken, and a search by target would need Jupiter.
+  - The surroundings of a region are neither all of a body nor a part of it, so they are no SpatialExtent ("an area the data cover, of the CelestialBody they are about: all of it (global) or part of it"), as "near Neptune" and "vicinity of Jupiter" give no HAS_SPATIAL_COVERAGE triple in the records "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" and "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1". The ground truth triple HAS_SPATIAL_COVERAGE "vicinity of the Jovian magnetosphere" is deleted. The record never says what the Jovian magnetosphere is, and no public reference gives the name one entity class, so no HAS_TARGET triple is written either.
+  - The references: no PDS4 context product names a magnetosphere (the target products listed at https://pds.nasa.gov/data/pds4/context-pds4/target/, which hold for Jupiter the planet, its system, its rings, its satellites and the Io torus, checked on 2026-11-20). Wikidata's magnetosphere of Jupiter (Q3041), also named "Jovian magnetosphere", is an instance of "magnetosphere" (Q6915), a subclass of "region of space" (Q26713767); a region of space is not "a natural object in space" (CelestialBody) and fits no other entity class, as "zone" alone fits none for the heliosphere in the record "STEREO-A/SECCHI/HI-1 FITS data" (https://www.wikidata.org/wiki/Q3041, checked on 2026-11-20).
 
 ## "CALIPSO Lidar Level 2 Vertical Feature Mask (VFM), V5-00" (pool position 62, id 9e49a827-733f-4a15-89e1-5f609f9a6b6e)
 
@@ -2557,7 +2567,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 6 items, 2 tha
 
 ## "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (pool position 92, id 7aeed9f7-aa69-44bf-8433-859c6c22e937)
 
-A held-out record, annotated on 2026-11-13 with the rules frozen. 11 items, 6 that may matter.
+A held-out record, annotated on 2026-11-13 with the rules frozen. 12 items, 7 that may matter.
 
 - **Left out:** "CALIBRATED" and "RESAMPLED" (title), and "resampled" and "globally calibrated" (notes, "This data set consists of resampled data" and "The LECP data are globally calibrated")
   - **Rule:** Writing a classed triple, rule 24: "A verb or participle that says only what was done to the data ("corrected", "calibrated", "detrended", "binned", "mapped", "edited", "convert", "weighted") names no method"
@@ -2597,6 +2607,10 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 11 items, 6 th
 - **Left out:** what "Jupiter" is, and "JUP" (title, "JUP", and notes, "in the vicinity of Jupiter")
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Jupiter is. Its entity class, CelestialBody, is written (HAS_TARGET "Jupiter"), by rule 1's *A name the record does not explain*. The title's "JUP" is written as "Jupiter": its letters begin the name the notes give (rule 23), unlike "SAT" in the record "VG1 SAT PWS EDITED SPECTRUM ANALYZER 4.0SEC V1.0", whose notes name no such body.
   - The reference: PDS4 context product urn:nasa:pds:context:target:planet.jupiter, "Jupiter", of type Planet (https://pds.nasa.gov/data/pds4/context-pds4/target/planet.jupiter_1.3.xml, checked on 2026-11-13).
+- **Left out:** "while the spacecraft was in the vicinity of" (notes, "while the spacecraft was in the vicinity of Jupiter") as an area the data cover
+  - **Rule:** Writing a classed triple, rule 19: "A qualifier that is a temporal resolution, an area the data cover, a processing level, a spatial resolution, a country, a time of day, or a target body is a ground truth triple of its own, and is taken out of the instance."
+  - "Jupiter" is the target body, written as HAS_TARGET "Jupiter". The surroundings of Jupiter are neither all of the body nor a part of it, so they are no SpatialExtent ("an area the data cover, of the CelestialBody they are about: all of it (global) or part of it"); the words say where the craft was when the data were taken, as "when at the vicinity of target 67P/CG" does in the record "ROSETTA-ORBITER 67P NAVCAM 2 COMET ESCORT 3 MTP019 V1.0".
+  - **May matter because:** it says the data were taken in the space around Jupiter.
 
 ## "Plasticity of the human IgM repertoire in response to a long-term spaceflight" (pool position 95, id 73521c6f-1378-4a8c-a47c-7626ee4f0de4)
 
@@ -2624,7 +2638,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. 6 items, 2 tha
 
 ## "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" (pool position 98, id 972e69c6-676d-4b25-aaf8-e180a4745617)
 
-A held-out record, annotated on 2026-11-13 with the rules frozen. The data set holds radar and satellite products made for a field campaign; the last paragraph of the notes tells the campaign, whose facts are general facts about something the record's dataset relates to (rule 21 of *Writing a classed triple*). 16 items, 8 that may matter.
+A held-out record, annotated on 2026-11-13 with the rules frozen. The data set holds radar and satellite products made for a field campaign; the last paragraph of the notes tells the campaign, whose facts are general facts about something the record's dataset relates to (rule 21 of *Writing a classed triple*). 17 items, 9 that may matter.
 
 - **Left out:** "sub-orbital campaign", "field campaign" and "research project" (notes, "the Dynamics and Chemistry of the Summer Stratosphere sub-orbital campaign" and "The Dynamics and Chemistry of the Summer Stratosphere (DCOTSS) field campaign is a NASA Earth Venture Suborbital research project")
   - **Rule:** What counts as a fact, rule 4: "A sentence that says what type of entity an instance refers to ("Kestrel is an imager") gives no ground truth triple: the instance's entity class says it"
@@ -2653,7 +2667,7 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. The data set h
   - The use names what was made from the two volumes, so it gives that product's input (rule 9: "A use that names what was made from the data gives that product's input"): "Identified GridRad overshoots" COMPUTED_FROM each of the two volumes.
 - **Left out:** "tropopause-overshooting convection" (notes, "used to identify tropopause-overshooting convection" and "Tropopause-overshooting convection is also identified using GOES visible and infrared geostationary satellite imagery") as a thing of its own
   - **Rule:** Writing a classed triple, rule 24: "For each processing step the record describes, find what it made (the output), what it was made from (the input), and how (the method)."
-  - The convection is what the two steps look for. What they made is named: "Identified GridRad overshoots", from the radar volumes, and "The satellite overshoot products", from the GOES imagery, which the record says complement the GridRad products. Both are written with COMPUTED_FROM.
+  - The convection is what the two steps look for. What they made is named: "Identified GridRad overshoots", from the radar volumes, and the "GOES-16 and GOES-17 satellite products", from the GOES imagery, which the record names again as "The satellite overshoot products" and says complement the GridRad products. Both are written with COMPUTED_FROM, the second for "GOES-16 products" and for "GOES-17 products" (rule 23 of *Writing a classed triple*: "One entity, one wording, within a record.").
   - **May matter because:** it names what the overshoot products show.
 - **Left out:** "ERA5" (notes, inside "ERA5 tropopause heights") as a fact of its own
   - **Rule:** What counts as a fact, rule 2: "When the naming states more than one predicate, or none, the name's words give no ground truth triple, since choosing one would add what the record does not state." (*A fact inside a name*)
@@ -2681,6 +2695,9 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. The data set h
   - **Rule:** What counts as a fact, rule 9: "A fact the record states for each member of a group it names only by a count or a common noun ("186 parameters each with …", "Each product is …") is written for the thing the group belongs to only when it stays true of that thing: what it holds, what it measures, what it comes from, or what format its files are in."
   - The deployments are named only by a count, and where they were based and when they took place are not among the facts the rule writes for the whole, as for "Each mission combined …" in the record "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data". "early to late summer" also names no particular summer (rule 9: "A ground truth triple needs a subject and an object the record names."), as "during the winter" does not in the record "SOLVE I Ground Site Data". For the record: Wikidata's Salina (Q1650620), also named "Salina, KS", is an instance of "city in the United States" (https://www.wikidata.org/wiki/Q1650620, checked on 2026-11-13).
   - **May matter because:** it says where the aircraft flew from, and in which season.
+- **Left out:** "enable an understanding of overshooting that occurs outside the NEXRAD network" (notes, "The satellite overshoot products complement the GridRad products and enable an understanding of overshooting that occurs outside the NEXRAD network")
+  - **Rule:** What counts as a fact, rule 9: "What data have been used for, or can be used for, is a fact of the work that used them, not of the data: when the record doesn't name that work, the use gives no ground truth triple."
+  - **May matter because:** it says what the satellite products add to the radar products.
 
 ## "ROSETTA-ORBITER 67P RSI 1/2/3 COMET ESCORT 4 1202 V1.0" (pool position 101, id 0e0d4132-ea7e-4608-a588-5ec41fc18711)
 
@@ -2754,8 +2771,8 @@ A held-out record, annotated on 2026-11-13 with the rules frozen. The data set h
   - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what NASA is. Its entity class, Organization, is written ("Convective Processes Experiment - Cabo Verde (CPEX-CV)" LED_BY_PARTY "NASA"), by rule 1's *A name the record does not explain*.
   - The reference: GCMD Providers keywords (version 25.2), the level "NASA" under "GOVERNMENT AGENCIES-U.S. FEDERAL AGENCIES", which holds NASA's centers and offices (https://cmr.earthdata.nasa.gov/kms/concepts/concept_scheme/providers?format=csv, checked on 2026-11-13).
 - **Left out:** what "Sal Island" is (notes, "will operate out of Sal Island, Cabo Verde")
-  - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Sal Island is. Its entity class, SpatialExtent, is written (CPEX-CV LOCATED_AT "Sal Island, Cabo Verde"), by rule 1's *A name the record does not explain*.
-  - The reference: Wikidata, Sal (Q111989), also named "Sal Island", "island of Cape Verde", an instance of "island", a place, which fits SpatialExtent and no other entity class (https://www.wikidata.org/wiki/Q111989, checked on 2026-11-13).
+  - **Rule:** What counts as a fact, rule 1: "An unexplained code or abbreviation gives no ground truth triple whose meaning depends on what it stands for, and what it stands for is never written, its entity class included". The record never says what Sal Island is. Its entity class, Place, is written (CPEX-CV LOCATED_AT "Sal Island, Cabo Verde"), by rule 1's *A name the record does not explain*.
+  - The reference: Wikidata, Sal (Q111989), also named "Sal Island", "island of Cape Verde", an instance of "island", which fits Place ("a named place on a CelestialBody, such as a site, a crater, an island or a region, other than an area the data cover (a SpatialExtent)") and no other entity class, since the record does not say that the data cover the island (https://www.wikidata.org/wiki/Q111989, checked on 2026-11-13).
 
 ## "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (pool position 110, id e7793e25-9923-44e2-8388-8f3fa0123f31)
 

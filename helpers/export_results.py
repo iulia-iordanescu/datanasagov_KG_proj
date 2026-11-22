@@ -667,12 +667,12 @@ def model_rows(gs: list, evidence: dict, gt_rows: list, second_opinion: list, se
 
 
 #: Roles no file of the runs or of annotations/ records (annotations/partial_pair_reviews.csv has no model column),
-#: written here by hand from the author's own account of the work (2026-11-19): the models, the counts and the
+#: written here by hand from the author's own account of the work (2026-11-19, counts brought up to date 2026-11-21): the models, the counts and the
 #: settings are hers. Each was run at its maker's default settings, so no setting was chosen and none is recorded
-#: elsewhere. The drafting of the 12 ground truth triples claude-fable-5.2 drafted is model_rows' drafting row.
+#: elsewhere. The drafting of the 38 ground truth triples claude-fable-5.2 drafted is model_rows' drafting row.
 BY_HAND = [
     {"model": "claude-fable-5-2", "role": "review of every partial pair", "where": "annotations/partial_pair_reviews.csv",
-     "count": 1169, "count_of": "partial pairs: 661 of the tuning records and 508 of the held-out records",
+     "count": 1209, "count_of": "partial pairs: 686 of the tuning records and 523 of the held-out records",
      "thinking": "the maker's default", "thinking_sent": "effort high", "temperature": "not sent"},
     {"model": "claude-fable-5-2", "role": "audits of the annotation guidelines and the ground truth",
      "where": "annotations/guidelines.md, annotations/ground_truth/",

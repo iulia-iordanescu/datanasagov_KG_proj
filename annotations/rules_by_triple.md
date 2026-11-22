@@ -706,7 +706,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Aqua" (Platform) LAUNCHED_ON "May 4, 2002" (Time): rules 12, 15, 21.
 - "Aqua" (Platform) HAS_ORBIT "sun synchronous, polar orbit with a daylight ascending node at 13:30" (Orbit): rules 12, 15, 21, 22, 23.
 - "Aqua" (Platform) FLIES_IN "A-train" (SatelliteFormation): rules 12, 15, 21.
-- "Earth Observation Satellites (EOS)" (SatelliteFormation) HAS_TARGET "Earth" (CelestialBody): rules 1, 12, 19, 20, 21.
+- "Earth Observation Satellites (EOS)" (Platform) HAS_TARGET "Earth" (CelestialBody): rules 1, 12, 19, 20, 21.
 - "Aqua" (Platform) HAS_TARGET "Earth" (CelestialBody): rules 1, 12, 19, 21.
 - "Aqua" (Platform) HAS_PURPOSE "study the global dynamics of the atmosphere" (Purpose): rules 12, 19, 21, 22.
 - "Aqua" (Platform) HAS_PURPOSE "study the global dynamics of the land" (Purpose): rules 12, 19, 21, 22.
@@ -1907,7 +1907,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 
 - Describes triple: "1e16bbd4-0f3f-4f88-bda1-55a553c1282e" (CatalogEntry) DESCRIBES "Shawano (SWNO) Ground-based Vector Magnetic Field (L2) 0.5 s Data" (Dataset): the section *The describes triple*, quoted above.
 - "Shawano (SWNO) Ground-based Vector Magnetic Field (L2) 0.5 s Data" (Dataset) FROM_PLATFORM "Shawano (SWNO)" (Platform): rules 16, 20, 23.
-- "Shawano (SWNO) Ground-based Vector Magnetic Field (L2) 0.5 s Data" (Dataset) HAS_MEASUREMENTS_OF "Ground-based Vector Magnetic Field" (PhysicalQuantity): rules 16, 19.
+- "Shawano (SWNO) Ground-based Vector Magnetic Field (L2) 0.5 s Data" (Dataset) HAS_VARIABLE "Ground-based Vector Magnetic Field" (Variable): rules 16, 19.
 - "Shawano (SWNO) Ground-based Vector Magnetic Field (L2) 0.5 s Data" (Dataset) HAS_PROCESSING_LEVEL "Level 2" (ProcessingLevel): rules 1, 16, 19, 23.
 - "Shawano (SWNO) Ground-based Vector Magnetic Field (L2) 0.5 s Data" (Dataset) HAS_TEMPORAL_RESOLUTION "0.5 s" (TemporalResolution): rules 16, 18, 19.
 - "Shawano (SWNO)" (Platform) HAS_IDENTIFIER "SWNO" (Identifier): rules 12, 20, 21, 23.
@@ -2259,6 +2259,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP020 RDR-INFLDSTR V1.0" (Dataset) HAS_VERSION "V1.0" (Version): rules 1, 16.
 - "V1.0" (Version) ALSO_KNOWN_AS "first version" (Version): rules 10, 12, 20, 23.
 - "ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP020 RDR-INFLDSTR V1.0" (Dataset) REVISED_AFTER "September 2019 PSA/PDS external peer review" (Task): rules 16, 22.
+- "September 2019 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "September 2019" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -2894,6 +2895,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER 67P OSIWAC 4 EXT3-MTP033 RDR-STR-REFL V1.0" (Dataset) HAS_VERSION "V1.0" (Version): rules 1, 16.
 - "V1.0" (Version) ALSO_KNOWN_AS "first version" (Version): rules 10, 12, 20, 23.
 - "ROSETTA-ORBITER 67P OSIWAC 4 EXT3-MTP033 RDR-STR-REFL V1.0" (Dataset) REVISED_AFTER "October 2018 PSA/PDS external peer review" (Task): rules 16, 22.
+- "October 2018 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "October 2018" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -3072,7 +3074,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "VIIRS band M4 (0.555 μm)" (Channel) CHANNEL_OF "Visible Infrared Imaging Radiometer Suite (VIIRS)" (Instrument): rules 12, 20, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_TEMPORAL_RESOLUTION "Daily" (TemporalResolution): rules 16, 23, 24.
 - "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_PROCESSING_LEVEL "L3" (ProcessingLevel): rules 1, 19.
-- "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "Global" (SpatialExtent): rule 19.
+- "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "globe" (SpatialExtent): rules 19, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_RESOLUTION "30 arc second (1,000 meter)" (SpatialResolution): rules 16, 18, 20, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) ON_GRID "Climate Modeling Grid (CMG)" (Grid): rules 1, 20, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_VERSION "V002" (Version): rule 1.
@@ -3921,8 +3923,13 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "SAGE III Ozone Loss and Validation Experiment (SOLVE)" (Mission) COORDINATED_WITH "German Aerospace Center’s (DLR) FALCON" (Platform): rules 12, 19, 21, 22, 23.
 - "OLEX Lidar" (Instrument) ABOARD "German Aerospace Center’s (DLR) FALCON" (Platform): rules 12, 21, 23.
 - "SAGE III Ozone Loss and Validation Experiment (SOLVE)" (Mission) HAS_NUMBER_OF "28 flights" (Value): rules 12, 18, 21, 23.
-- "SOLVE I" (MissionPhase) HAS_NUMBER_OF "17 total flights" (Value): rules 9, 12, 18, 21, 23.
+- "SAGE III Ozone Loss and Validation Experiment (SOLVE)" (Mission) PART_OF "Atmospheric Effects of Aviation Project (AEAP)" (Organization): rules 4, 12, 15, 20, 21, 22, 23.
+- "SAGE III Ozone Loss and Validation Experiment (SOLVE)" (Mission) PART_OF "Earth Observing System (EOS)" (Organization): rules 4, 12, 15, 20, 21, 22, 23.
+- "SOLVE I" (MissionPhase) HAS_NUMBER_OF "17 flights" (Value): rules 9, 12, 18, 21, 23.
 - "SOLVE II" (MissionPhase) HAS_NUMBER_OF "11 flights" (Value): rules 12, 18, 21.
+- "Atmospheric Effects of Aviation Project (AEAP)" (Organization) PART_OF "NASA’s Earth Science Enterprise (ESE)" (Organization): rules 12, 20, 21, 22.
+- "Earth Observing System (EOS)" (Organization) PART_OF "NASA’s Earth Science Enterprise (ESE)" (Organization): rules 12, 20, 21, 22.
+- "Earth Observing System (EOS)" (Organization) HAS_TARGET "Earth" (CelestialBody): rules 1, 12, 19, 20, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -4298,7 +4305,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) PRODUCTION_STARTED_ON "Sept 2024" (Time): rules 9, 23.
 - "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_FILE_FORMAT "GeoTIFF (Geographic Tagged Image File Format)" (FileFormat): rules 9, 20.
 - "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_VARIABLE "water classification" (Variable): rules 9, 22.
-- "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_ANCILLARY_DATA "confidence" (Variable): rules 9, 22, 23.
+- "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_ANCILLARY_DATA "confidence layer" (Variable): rules 9, 22.
 - "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) COMPUTED_FROM "modified Copernicus Sentinel data" (Dataset): rules 20, 21, 23, 24.
 - "modified Copernicus Sentinel data" (Dataset) HAS_TIME_SPAN "2024-2025" (Time): rules 12, 20, 21.
 - "OPERA" (Organization) INFORMED_BY "Satellite Needs Working Group (SNWG)" (Organization): rules 1, 12, 20, 21.
@@ -4505,7 +4512,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "NBAR for VIIRS band M4 (0.555 μm)" (Variable) FOR_CHANNEL "VIIRS band M4 (0.555 μm)" (Channel): rules 12, 20.
 - "VIIRS band M4 (0.555 μm)" (Channel) CHANNEL_OF "Visible Infrared Imaging Radiometer Suite (VIIRS)" (Instrument): rules 12, 20, 23.
 - "VIIRS/NPP BRDF/Albedo NBAR at Solar Noon Band M4 Daily L3 Global 30ArcSec CMG V002" (Dataset) HAS_PROCESSING_LEVEL "L3" (ProcessingLevel): rules 1, 19.
-- "VIIRS/NPP BRDF/Albedo NBAR at Solar Noon Band M4 Daily L3 Global 30ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "Global" (SpatialExtent): rule 19.
+- "VIIRS/NPP BRDF/Albedo NBAR at Solar Noon Band M4 Daily L3 Global 30ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "globe" (SpatialExtent): rules 19, 23.
 - "VIIRS/NPP BRDF/Albedo NBAR at Solar Noon Band M4 Daily L3 Global 30ArcSec CMG V002" (Dataset) HAS_VERSION "V002" (Version): rule 1.
 - "VIIRS/NPP BRDF/Albedo NBAR at Solar Noon Band M4 Daily L3 Global 30ArcSec CMG V002" (Dataset) DOCUMENTED_AT "https://landweb.modaps.eosdis.nasa.gov/knownissue" (WebPage): rules 9, 20.
 
@@ -4689,7 +4696,6 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) ABOARD "STEREO spacecraft" (Platform): rules 9, 12, 21, 23.
 - "STEREO spacecraft" (Platform) PART_OF "STEREO" (Mission): rules 12, 21.
 - "STEREO" (Mission) HAS_NUMBER_OF "two STEREO spacecraft" (Value): rules 12, 18, 21.
-- "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) USES_TECHNIQUE "remote sensing" (Technique): rules 4, 12, 15, 21.
 - "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_PURPOSE "observe coronal mass ejections (CMEs)" (Purpose): rules 12, 19, 20, 21, 22.
 - "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_TARGET "Sun" (CelestialBody): rules 1, 12, 19, 21.
 - "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_PURPOSE "observe coronal mass ejections (CMEs) in transit outwards to 1 AU" (Purpose): rules 12, 20, 21, 22.
@@ -5262,11 +5268,15 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Gateway to Astronaut Photography of Earth" (WebTool) HAS_TARGET "Earth" (CelestialBody): rules 1, 19.
 - "Gateway to Astronaut Photography of Earth" (WebTool) HAS_VARIABLE "information about names of topographic features" (Variable): rules 5, 9, 19, 22, 23.
 - "Gateway to Astronaut Photography of Earth" (WebTool) HAS_VARIABLE "information about names of albedo features" (Variable): rules 5, 9, 19, 22, 23.
-- "Gateway to Astronaut Photography of Earth" (WebTool) HAS_TARGET "planets" (CelestialBody): rules 19, 22, 23.
-- "Gateway to Astronaut Photography of Earth" (WebTool) HAS_TARGET "satellites" (CelestialBody): rules 19, 22, 23.
-- "Gateway to Astronaut Photography of Earth" (WebTool) HAS_TARGET "planetary ring systems" (CelestialBody): rules 9, 19, 22.
-- "Gateway to Astronaut Photography of Earth" (WebTool) HAS_TARGET "planetary ring-gap systems" (CelestialBody): rules 9, 19, 22.
+- "information about names of topographic features" (Variable) HAS_TARGET "planets" (CelestialBody): rules 12, 19, 21, 22, 23.
+- "information about names of topographic features" (Variable) HAS_TARGET "satellites" (CelestialBody): rules 12, 19, 21, 22, 23.
+- "information about names of topographic features" (Variable) HAS_TARGET "planetary ring systems" (CelestialBody): rules 9, 12, 19, 21, 22.
+- "information about names of topographic features" (Variable) HAS_TARGET "planetary ring-gap systems" (CelestialBody): rules 9, 12, 19, 21, 22.
 - "International Astronomical Union (IAU)" (Organization) CREATED_ON "1919" (Time): rules 12, 20, 21.
+- "information about names of albedo features" (Variable) HAS_TARGET "planets" (CelestialBody): rules 12, 19, 21, 22, 23.
+- "information about names of albedo features" (Variable) HAS_TARGET "satellites" (CelestialBody): rules 12, 19, 21, 22, 23.
+- "information about names of albedo features" (Variable) HAS_TARGET "planetary ring systems" (CelestialBody): rules 9, 12, 19, 21, 22.
+- "information about names of albedo features" (Variable) HAS_TARGET "planetary ring-gap systems" (CelestialBody): rules 9, 12, 19, 21, 22.
 
 ### Rule 1 (part of the guidelines)
 
@@ -5420,6 +5430,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "WMAP 7-Year Internal Templates and Needlets New Source Catalog" (Dataset) COMPUTED_FROM "electronic version of Table 6 from the reference paper" (Dataset): rules 15, 21, 23, 24.
 - "electronic version of Table 6 from the reference paper" (Dataset) OBTAINED_FROM "ApJ" (Document): rules 12, 20, 21, 23.
 - "WMAP 7-Year Internal Templates and Needlets New Source Catalog" (Dataset) PROVIDED_BY_PARTY "NASA HEASARC" (Organization): rules 1, 12.
+- "WMAP 7-Year Internal Templates and Needlets New Source Catalog" (Dataset) FROM_PLATFORM "Wilkinson Microwave Anisotropy Probe (WMAP)" (Platform): rules 20, 23.
 - "NASA HEASARC" (Organization) PART_OF "NASA" (Organization): rules 1, 12, 21.
 
 ### Rule 1 (part of the guidelines)
@@ -6112,6 +6123,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP019 RDR-INFLDSTR V1.0" (Dataset) HAS_VERSION "V1.0" (Version): rules 1, 16.
 - "V1.0" (Version) ALSO_KNOWN_AS "first version" (Version): rules 10, 12, 20, 23.
 - "ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP019 RDR-INFLDSTR V1.0" (Dataset) REVISED_AFTER "September 2019 PSA/PDS external peer review" (Task): rules 16, 22.
+- "September 2019 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "September 2019" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -6774,7 +6786,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 
 - Describes triple: "26714637-d3cd-4e11-9600-5b764346bef3" (CatalogEntry) DESCRIBES "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset): the section *The describes triple*, quoted above.
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) FROM_MISSION "First ISCCP Regional Experiment (FIRE)" (Mission): rule 20.
-- "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_MISSION_PHASE "second cirrus IFO" (MissionPhase): rules 16, 23.
+- "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) FROM_CAMPAIGN "second cirrus IFO" (Campaign): rules 16, 23.
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) ACQUIRED_BY_INSTRUMENT "GSFC Raman Lidar" (Instrument): rules 16, 23.
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_MEASUREMENTS_OF "water vapor mixing ratio (wvmr)" (PhysicalQuantity): rule 20.
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_ANCILLARY_DATA "altitudes" (Variable): rule 22.
@@ -6785,6 +6797,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_COMPOSITING_PERIOD "one minute" (Value): rules 16, 18, 24.
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_VERTICAL_RESOLUTION "75 meter" (Value): rules 9, 18.
 - "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_VERTICAL_RANGE "from 0.4135 to 10.299 kilometers" (Value): rules 9, 16, 18, 22.
+- "First ISCCP Regional Experiment (FIRE) Cirrus Phase II Raman Lidar Data" (Dataset) HAS_TEMPORAL_RESOLUTION "one minute" (TemporalResolution): rules 18, 19.
 - "First ISCCP Regional Experiment (FIRE)" (Mission) HAS_PURPOSE "improve data products" (Purpose): rules 12, 21, 22, 23.
 - "First ISCCP Regional Experiment (FIRE)" (Mission) HAS_PURPOSE "improve cloud/radiation parameterizations used in general circulation models (GCMs)" (Purpose): rules 12, 21, 22, 23.
 - "First ISCCP Regional Experiment (FIRE)" (Mission) HAS_PURPOSE "seek the basic understanding of the interaction of physical processes in determining life cycles of cirrus systems" (Purpose): rules 12, 21, 22, 23.
@@ -6792,17 +6805,17 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "First ISCCP Regional Experiment (FIRE)" (Mission) HAS_PURPOSE "seek the basic understanding of the interaction of physical processes in determining the radiative properties of these clouds during their life cycles" (Purpose): rules 12, 21, 22, 23.
 - "First ISCCP Regional Experiment (FIRE)" (Mission) HAS_PURPOSE "investigate the interrelationships between ISCCP data, GCM parameterizations, and higher space and time resolution cloud data" (Purpose): rules 12, 21, 22, 23.
 - "First ISCCP Regional Experiment (FIRE)" (Mission) HAS_NUMBER_OF "four intensive field-observation periods" (Value): rules 10, 12, 18, 21, 23.
-- "cirrus IFO" (MissionPhase) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
-- "cirrus IFO" (MissionPhase) HAS_TIME_SPAN "October 13 - November 2, 1986" (Time): rules 12, 20, 21, 23.
-- "marine stratocumulus IFO" (MissionPhase) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
-- "marine stratocumulus IFO" (MissionPhase) HAS_TIME_SPAN "June 29 - July 20, 1987" (Time): rules 12, 20, 21, 23.
-- "marine stratocumulus IFO" (MissionPhase) LOCATED_AT "off the southwestern coast of California" (SpatialExtent): rules 12, 21, 23.
-- "second cirrus IFO" (MissionPhase) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
-- "second cirrus IFO" (MissionPhase) HAS_TIME_SPAN "November 13 - December 7, 1991" (Time): rules 12, 20, 21, 23.
-- "second cirrus IFO" (MissionPhase) LOCATED_AT "southeastern Kansas" (SpatialExtent): rules 12, 21, 23.
-- "second marine stratocumulus IFO" (MissionPhase) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
-- "second marine stratocumulus IFO" (MissionPhase) HAS_TIME_SPAN "June 1 - June 28, 1992" (Time): rules 12, 20, 21, 23.
-- "second marine stratocumulus IFO" (MissionPhase) LOCATED_AT "eastern North Atlantic Ocean" (SpatialExtent): rules 12, 21, 23.
+- "cirrus IFO" (Campaign) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
+- "cirrus IFO" (Campaign) HAS_TIME_SPAN "October 13 - November 2, 1986" (Time): rules 12, 20, 21, 23.
+- "marine stratocumulus IFO" (Campaign) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
+- "marine stratocumulus IFO" (Campaign) HAS_TIME_SPAN "June 29 - July 20, 1987" (Time): rules 12, 20, 21, 23.
+- "marine stratocumulus IFO" (Campaign) LOCATED_AT "off the southwestern coast of California" (SpatialExtent): rules 12, 21, 23.
+- "second cirrus IFO" (Campaign) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
+- "second cirrus IFO" (Campaign) HAS_TIME_SPAN "November 13 - December 7, 1991" (Time): rules 12, 20, 21, 23.
+- "second cirrus IFO" (Campaign) LOCATED_AT "southeastern Kansas" (SpatialExtent): rules 12, 21, 23.
+- "second marine stratocumulus IFO" (Campaign) PART_OF "First ISCCP Regional Experiment (FIRE)" (Mission): rules 12, 21, 23.
+- "second marine stratocumulus IFO" (Campaign) HAS_TIME_SPAN "June 1 - June 28, 1992" (Time): rules 12, 20, 21, 23.
+- "second marine stratocumulus IFO" (Campaign) LOCATED_AT "eastern North Atlantic Ocean" (SpatialExtent): rules 12, 21, 23.
 
 ### Rule 9 (part of the guidelines)
 
@@ -7074,7 +7087,6 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - Describes triple: "cd62b985-b784-4df3-a0d0-cb9a5725349f" (CatalogEntry) DESCRIBES "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset): the section *The describes triple*, quoted above.
 - "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) FROM_PLATFORM "Voyager 2" (Platform): rules 1, 23.
 - "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) HAS_TARGET "Neptune" (CelestialBody): rules 1, 19, 23.
-- "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) HAS_SPATIAL_COVERAGE "near Neptune" (SpatialExtent): rule 19.
 - "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) HAS_MEASUREMENTS_OF "ion densities" (PhysicalQuantity): rule 22.
 - "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) HAS_MEASUREMENTS_OF "ion temperatures" (PhysicalQuantity): rule 22.
 - "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) HAS_MEASUREMENTS_OF "ion velocities" (PhysicalQuantity): rule 22.
@@ -7653,7 +7665,6 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 ## "ARCTAS Model Data" (pool position 49, id 01432301-e0a8-4138-b1a1-ed57954c5fd6)
 
 - Describes triple: "01432301-e0a8-4138-b1a1-ed57954c5fd6" (CatalogEntry) DESCRIBES "ARCTAS Model Data" (Dataset): the section *The describes triple*, quoted above.
-- "ARCTAS Model Data" (Dataset) HAS_IDENTIFIER "ARCTAS_Model_Data" (Identifier): rules 20, 23.
 - "ARCTAS Model Data" (Dataset) FROM_MISSION "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission): rules 16, 20, 23.
 - "modeled chemical data" (Dataset) PART_OF "ARCTAS Model Data" (Dataset): rules 12, 21, 22.
 - "modeled aerosol data" (Dataset) PART_OF "ARCTAS Model Data" (Dataset): rules 12, 21, 22.
@@ -7672,7 +7683,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the atmospheric composition of boreal forest fires" (Purpose): rules 12, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the climate implications of boreal forest fires" (Purpose): rules 12, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand aerosol radiative forcing from climate perturbations" (Purpose): rules 12, 20, 21, 23.
-- "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone, aerosols, mercury, and halogens" (Purpose): rules 12, 20, 21, 22, 23.
+- "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone" (Purpose): rules 12, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from aircraft related to pollution and related environmental perturbations in the Arctic into science models" (Purpose): rules 12, 19, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from satellites related to pollution and related environmental perturbations in the Arctic into science models" (Purpose): rules 12, 19, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_TARGET "earth" (CelestialBody): rules 1, 12, 19, 20, 21, 23.
@@ -7691,6 +7702,9 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) USES_PLATFORM "DC-8" (Platform): rules 4, 12, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) USES_PLATFORM "P-3B" (Platform): rules 4, 12, 20, 21, 22, 23.
 - "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) USES_PLATFORM "BE-200" (Platform): rules 4, 12, 20, 21, 22, 23.
+- "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on aerosols" (Purpose): rules 12, 20, 21, 22, 23.
+- "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on mercury" (Purpose): rules 12, 20, 21, 22, 23.
+- "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on halogens" (Purpose): rules 12, 20, 21, 22, 23.
 - "MISR" (Instrument) ABOARD "Terra" (Platform): rules 4, 12, 21, 23.
 - "Terra" (Platform) HAS_TARGET "earth" (CelestialBody): rules 1, 12, 19, 21, 23.
 - "Terra" (Platform) HAS_PURPOSE "provides measurements that provide information about the environment" (Purpose): rules 12, 19, 21, 22, 23.
@@ -7866,7 +7880,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "VIIRS band M3 (0.488 μm)" (Channel) CHANNEL_OF "Visible Infrared Imaging Radiometer Suite (VIIRS)" (Instrument): rules 12, 20, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_TEMPORAL_RESOLUTION "Daily" (TemporalResolution): rules 16, 23, 24.
 - "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_PROCESSING_LEVEL "L3" (ProcessingLevel): rules 1, 19.
-- "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "Global" (SpatialExtent): rule 19.
+- "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "globe" (SpatialExtent): rules 19, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_RESOLUTION "30 arc second (1,000 meter)" (SpatialResolution): rules 16, 18, 20, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) ON_GRID "Climate Modeling Grid (CMG)" (Grid): rules 1, 20, 23.
 - "VIIRS/NPP BRDF/Albedo Parameter 1 Band M3 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_VERSION "V002" (Version): rule 1.
@@ -8448,7 +8462,9 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "surface-based lifting condensation level" (Variable) COMPUTED_FROM "temperature values" (Dataset): rules 12, 21, 22, 24.
 - "surface-based lifting condensation level" (Variable) COMPUTED_FROM "humidity values" (Dataset): rules 12, 21, 22, 24.
 - "temperature values" (Dataset) FROM_PLATFORM "flux tower" (Platform): rules 12, 21, 22, 23.
+- "temperature values" (Dataset) HAS_MEASUREMENTS_OF "temperature" (PhysicalQuantity): rules 12, 21, 22.
 - "humidity values" (Dataset) FROM_PLATFORM "flux tower" (Platform): rules 12, 21, 22, 23.
+- "humidity values" (Dataset) HAS_MEASUREMENTS_OF "humidity" (PhysicalQuantity): rules 12, 21, 22.
 - "flux tower" (Platform) LOCATED_AT "NSA-OJP" (SpatialExtent): rules 12, 21, 23.
 - "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) HAS_SPATIAL_COVERAGE "NSA-OJP" (SpatialExtent): rules 16, 23.
 - "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) HAS_SPATIAL_COVERAGE "SSA-OBS" (SpatialExtent): rules 16, 22, 23.
@@ -8563,6 +8579,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER 67P OSIWAC 4 ESC2-MTP015 RDR-REFLECT V1.0" (Dataset) HAS_VERSION "V1.0" (Version): rules 1, 16.
 - "V1.0" (Version) ALSO_KNOWN_AS "first version" (Version): rules 10, 12, 20, 23.
 - "ROSETTA-ORBITER 67P OSIWAC 4 ESC2-MTP015 RDR-REFLECT V1.0" (Dataset) REVISED_AFTER "October 2018 PSA/PDS external peer review" (Task): rules 16, 22.
+- "October 2018 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "October 2018" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -8905,7 +8922,6 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Voyager 1 Plasma Wave Receiver spectrum analyzer" (Instrument) PART_OF "Plasma Wave Receiver" (Instrument): rules 12, 21.
 - "VG1 SAT PWS EDITED SPECTRUM ANALYZER 4.0SEC V1.0" (Dataset) HAS_MEASUREMENTS_OF "edited, wave electric field intensities" (PhysicalQuantity): rules 16, 18, 24.
 - "VG1 SAT PWS EDITED SPECTRUM ANALYZER 4.0SEC V1.0" (Dataset) HAS_TEMPORAL_RESOLUTION "4-second" (TemporalResolution): rules 16, 18, 23.
-- "VG1 SAT PWS EDITED SPECTRUM ANALYZER 4.0SEC V1.0" (Dataset) HAS_SPATIAL_COVERAGE "vicinity of the Jovian magnetosphere" (SpatialExtent): rule 23.
 - "Voyager 1 Plasma Wave Receiver spectrum analyzer" (Instrument) HAS_NUMBER_OF "16 spectrum analyzer channels" (Value): rules 12, 18, 21, 23.
 - "Voyager 1 Plasma Wave Receiver spectrum analyzer" (Instrument) HAS_FREQUENCY_RANGE "from 10 Hertz to 56.2 kiloHertz" (Value): rules 9, 12, 18, 21, 22, 23.
 - "VG1 SAT PWS EDITED SPECTRUM ANALYZER 4.0SEC V1.0" (Dataset) HAS_ANCILLARY_DATA "time of the beginning of the scan" (Variable): rules 9, 23.
@@ -10105,6 +10121,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER 67P OSINAC 4 ESC4-MTP024 RDR-STRLIGHT V1.0" (Dataset) HAS_VERSION "V1.0" (Version): rules 1, 16.
 - "V1.0" (Version) ALSO_KNOWN_AS "first version" (Version): rules 10, 12, 20, 23.
 - "ROSETTA-ORBITER 67P OSINAC 4 ESC4-MTP024 RDR-STRLIGHT V1.0" (Dataset) REVISED_AFTER "October 2018 PSA/PDS external peer review" (Task): rules 16, 22.
+- "October 2018 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "October 2018" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -10631,7 +10648,6 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (Dataset) HAS_TARGET "Jupiter" (CelestialBody): rules 1, 19, 23.
 - "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (Dataset) ACQUIRED_BY_INSTRUMENT "Low Energy Charged Particle (LECP)" (Instrument): rules 16, 20, 23.
 - "Low Energy Charged Particle (LECP)" (Instrument) ABOARD "Voyager 2" (Platform): rules 1, 12, 15, 21, 23.
-- "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (Dataset) HAS_SPATIAL_COVERAGE "vicinity of Jupiter" (SpatialExtent): rules 15, 23.
 - "Low Energy Charged Particle (LECP)" (Instrument) MEASURES "intensities of in-situ charged particles (>26 keV electrons and >30 keV ions)" (PhysicalQuantity): rules 12, 20, 21, 23.
 - "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (Dataset) HAS_NUMBER_OF "almost 100 LECP channels" (Value): rules 7, 9, 18.
 - "VG2 JUP LECP CALIBRATED RESAMPLED SECTORED 15MIN V1.1" (Dataset) HAS_TEMPORAL_RESOLUTION "about 15 minute" (TemporalResolution): rules 7, 18, 19, 23.
@@ -10851,21 +10867,23 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "GOES-17 products" (Dataset) PART_OF "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" (Dataset): rules 12, 16, 21, 22, 23.
 - "GOES-16 products" (Dataset) FROM_PLATFORM "GOES-16" (Platform): rules 12, 21, 22, 23.
 - "GOES-17 products" (Dataset) FROM_PLATFORM "GOES-17" (Platform): rules 12, 21, 23.
-- "satellite overshoot products" (Dataset) COMPUTED_FROM "GOES visible imagery" (Dataset): rules 12, 21, 22, 23, 24.
-- "satellite overshoot products" (Dataset) COMPUTED_FROM "GOES infrared imagery" (Dataset): rules 12, 21, 22, 23, 24.
+- "GOES-16 products" (Dataset) COMPUTED_FROM "GOES visible imagery" (Dataset): rules 12, 21, 22, 23, 24.
+- "GOES-16 products" (Dataset) COMPUTED_FROM "GOES infrared imagery" (Dataset): rules 12, 21, 22, 23, 24.
 - "GOES-16 products" (Dataset) HAS_MEASUREMENTS_OF "derived cloud top altitude" (PhysicalQuantity): rules 12, 21, 22, 23.
 - "GOES-17 products" (Dataset) HAS_MEASUREMENTS_OF "derived cloud top altitude" (PhysicalQuantity): rules 12, 21, 22, 23.
 - "GOES-16 products" (Dataset) HAS_VARIABLE "convective overshoot probability" (Variable): rules 12, 21, 22, 23.
 - "GOES-17 products" (Dataset) HAS_VARIABLE "convective overshoot probability" (Variable): rules 12, 21, 22, 23.
-- "GOES-16 products" (Dataset) HAS_VARIABLE "visible texture rating product" (Variable): rules 12, 21, 22, 23.
-- "GOES-17 products" (Dataset) HAS_VARIABLE "visible texture rating product" (Variable): rules 12, 21, 22, 23.
+- "GOES-16 products" (Dataset) HAS_VARIABLE "visible texture rating" (Variable): rules 12, 21, 22, 23.
+- "GOES-17 products" (Dataset) HAS_VARIABLE "visible texture rating" (Variable): rules 12, 21, 22, 23.
 - "GOES-16 products" (Dataset) HAS_TEMPORAL_RESOLUTION "10-minute" (TemporalResolution): rules 12, 18, 21, 22, 23.
 - "GOES-17 products" (Dataset) HAS_TEMPORAL_RESOLUTION "10-minute" (TemporalResolution): rules 12, 18, 21, 22, 23.
+- "GOES-17 products" (Dataset) COMPUTED_FROM "GOES visible imagery" (Dataset): rules 12, 21, 22, 23, 24.
+- "GOES-17 products" (Dataset) COMPUTED_FROM "GOES infrared imagery" (Dataset): rules 12, 21, 22, 23, 24.
+- "GOES-17 products" (Dataset) RELATED_TO "NEXRAD GridRad data" (Dataset): rules 12, 21, 22, 23.
 - "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" (Dataset) HAS_SPATIAL_COVERAGE "North America" (SpatialExtent): no rules recorded yet.
 - "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" (Dataset) HAS_SPATIAL_COVERAGE "most of Mexico" (SpatialExtent): rule 22.
 - "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" (Dataset) HAS_SPATIAL_COVERAGE "most of Canada" (SpatialExtent): rule 22.
-- "satellite overshoot products" (Dataset) RELATED_TO "NEXRAD GridRad data" (Dataset): rules 12, 21, 23.
-- "satellite overshoot products" (Dataset) HAS_PURPOSE "enable an understanding of overshooting that occurs outside the NEXRAD network" (Purpose): rules 12, 21.
+- "GOES-16 products" (Dataset) RELATED_TO "NEXRAD GridRad data" (Dataset): rules 12, 21, 22, 23.
 - "Dynamics and Chemistry of the Summer Stratosphere Radar and Satellite (Remote Sensing) Data Products" (Dataset) FROM_CAMPAIGN "first deployment" (Campaign): rules 9, 10.
 - "first deployment" (Campaign) PART_OF "Dynamics and Chemistry of the Summer Stratosphere (DCOTSS)" (Mission): rules 12, 21, 23.
 - "Dynamics and Chemistry of the Summer Stratosphere (DCOTSS)" (Mission) HAS_PURPOSE "investigating these thunderstorms" (Purpose): rules 4, 12, 20, 21.
@@ -11272,7 +11290,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) EXTENDS "CPEX – Aerosols & Winds (CPEX-AW)" (Mission): rules 12, 20, 21, 23.
 - "CPEX – Aerosols & Winds (CPEX-AW)" (Mission) HAS_TIME_SPAN "between August to September 2021" (Time): rules 12, 20, 21, 22, 23.
 - "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) HAS_TIME_SPAN "between 1-30 September 2022" (Time): rules 12, 20, 21, 22, 23.
-- "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) LOCATED_AT "Sal Island, Cabo Verde" (SpatialExtent): rules 1, 12, 19, 20, 21, 23.
+- "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) LOCATED_AT "Sal Island, Cabo Verde" (Place): rules 1, 12, 19, 20, 21, 23.
 - "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) HAS_PURPOSE "investigating atmospheric dynamics" (Purpose): rules 9, 12, 20, 21, 22, 23.
 - "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) HAS_PURPOSE "investigating marine boundary layer properties" (Purpose): rules 9, 12, 20, 21, 22, 23.
 - "Convective Processes Experiment - Cabo Verde (CPEX-CV)" (Mission) HAS_PURPOSE "investigating convection" (Purpose): rules 9, 12, 20, 21, 22, 23.
@@ -11456,7 +11474,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_SPATIAL_REPRESENTATION "time-ordered vertical profiles" (SpatialRepresentation): rules 15, 19, 22.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_MEASUREMENTS_OF "temperature" (PhysicalQuantity): rules 15, 22.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_MEASUREMENTS_OF "concentration of O3" (PhysicalQuantity): rules 15, 22.
-- "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_MEASUREMENTS_OF "concentration of H2O" (PhysicalQuantity): rules 15, 22.
+- "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_VARIABLE "concentration of H2O" (Variable): rules 15, 22, 24.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_MEASUREMENTS_OF "concentration of CH4" (PhysicalQuantity): rules 15, 22.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_MEASUREMENTS_OF "concentration of N2O" (PhysicalQuantity): rules 15, 22.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_MEASUREMENTS_OF "concentration of NO" (PhysicalQuantity): rules 15, 22.
@@ -11481,7 +11499,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_SPATIAL_COVERAGE "between latitude 34S and 80N" (SpatialExtent): rule 22.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) HAS_SPATIAL_COVERAGE "between latitude 80S and 34N" (SpatialExtent): rule 22.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) PRODUCED_USING_ALGORITHM "version 9 algorithm" (Algorithm): rules 23, 24.
-- "H2O" (Variable) PRODUCED_USING_ALGORITHM "version 7 algorithm" (Algorithm): rules 12, 21, 22, 23, 24.
+- "concentration of H2O" (Variable) PRODUCED_USING_ALGORITHM "version 7 algorithm" (Algorithm): rules 12, 21, 22, 23, 24.
 - "UARS Cryogenic Limb Array Etalon Spectrometer (CLAES) Level 3AT V009 (UARCL3AT) at GES DISC" (Dataset) ON_GRID "UARS standard pressure levels" (Grid): rule 20.
 - "UARS standard pressure levels" (Grid) HAS_UNIT "mbars" (Unit): rules 12, 20, 21.
 - "UARS standard pressure levels" (Grid) PRODUCED_USING_ALGORITHM "P(i) = 1000 * 10**(-i/6) for i = 0, 1, 2, ..." (Algorithm): rules 12, 20, 21, 24.
@@ -11662,6 +11680,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER EARTH OSIWAC 3 EAR2 RDR V2.0" (Dataset) HAS_TARGET "Earth" (CelestialBody): rules 1, 9, 16, 23.
 - "ROSETTA-ORBITER EARTH OSIWAC 3 EAR2 RDR V2.0" (Dataset) HAS_VERSION "V2.0" (Version): rules 1, 16.
 - "ROSETTA-ORBITER EARTH OSIWAC 3 EAR2 RDR V2.0" (Dataset) REVISED_AFTER "October 2018 PSA/PDS external peer review" (Task): rules 16, 22.
+- "October 2018 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "October 2018" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 
@@ -12301,6 +12320,7 @@ Every record has one [classed triple](../docs/terminology.md#2-triples) that no 
 - "ROSETTA-ORBITER 67P OSIWAC 4 EXT2-MTP028 RDR-INF-REFL V1.0" (Dataset) HAS_VERSION "V1.0" (Version): rules 1, 16.
 - "V1.0" (Version) ALSO_KNOWN_AS "first version" (Version): rules 10, 12, 20, 23.
 - "ROSETTA-ORBITER 67P OSIWAC 4 EXT2-MTP028 RDR-INF-REFL V1.0" (Dataset) REVISED_AFTER "September 2019 PSA/PDS external peer review" (Task): rules 16, 22.
+- "September 2019 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "September 2019" (Time): rules 12, 21.
 
 ### Rule 1 (part of the guidelines)
 

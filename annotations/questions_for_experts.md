@@ -366,6 +366,7 @@ Checked again on 2026-10-31, the old (c) above, against GCMD and CMR: GCMD's Pla
 - classed triple of the record at pool position 4: "Aqua" (Platform) HAS_TARGET "Earth" (CelestialBody)
 - classed triple of the record at pool position 4: "Aqua" (Platform) LAUNCHED_BY_PARTY "NASA" (Organization)
 - classed triple of the record at pool position 4: "Aqua" (Platform) LAUNCHED_ON "May 4, 2002" (Time)
+- classed triple of the record at pool position 4: "Earth Observation Satellites (EOS)" (Platform) HAS_TARGET "Earth" (CelestialBody)
 - classed triple of the record at pool position 5: "DAWN GRAND MAP VESTA FAST NEUTRON RESIDUAL V1.0" (Dataset) FROM_PLATFORM "DAWN" (Platform)
 - classed triple of the record at pool position 6: "MODIS/Terra+Aqua Land Aerosol Optical Depth Daily L2G Global 1km SIN Grid" (Dataset) FROM_PLATFORM "Terra" (Platform)
 - classed triple of the record at pool position 6: "MODIS/Terra+Aqua Land Aerosol Optical Depth Daily L2G Global 1km SIN Grid" (Dataset) FROM_PLATFORM "Aqua" (Platform)
@@ -439,7 +440,10 @@ Checked again on 2026-10-31, the old (c) above, against GCMD and CMR: GCMD's Pla
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the atmospheric composition of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the climate implications of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand aerosol radiative forcing from climate perturbations" (Purpose)
-- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone, aerosols, mercury, and halogens" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on aerosols" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on mercury" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on halogens" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from aircraft related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from satellites related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_TARGET "earth" (CelestialBody)
@@ -746,13 +750,21 @@ Checked on 2026-10-31, the notes left for us above. The old (h): the emissivitie
 - classed triple of the record at pool position 24: "data field for combined orbit node" (Variable) HAS_NUMBER_OF "7 waves" (Value)
 - classed triple of the record at pool position 25: "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_VARIABLE "open inland water bodies greater than 3 hectares and 200 meters in width" (Variable)
 - classed triple of the record at pool position 25: "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_VARIABLE "water classification" (Variable)
-- classed triple of the record at pool position 25: "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_ANCILLARY_DATA "confidence" (Variable)
+- classed triple of the record at pool position 25: "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_ANCILLARY_DATA "confidence layer" (Variable)
 - classed triple of the record at pool position 28: "STEREO radio receivers" (Instrument) MEASURES "wave intensity" (PhysicalQuantity)
 - classed triple of the record at pool position 28: "STEREO radio receivers" (Instrument) MEASURES "source direction" (PhysicalQuantity)
 - classed triple of the record at pool position 28: "STEREO radio receivers" (Instrument) MEASURES "angular size" (PhysicalQuantity)
 - classed triple of the record at pool position 28: "10-40 kHz receiver" (Instrument) MEASURES "radio waves near the 1 AU electron plasma frequency" (PhysicalQuantity)
 - classed triple of the record at pool position 28: "10-40 kHz receiver" (Instrument) MEASURES "plasma waves near the 1 AU electron plasma frequency" (PhysicalQuantity)
 - classed triple of the record at pool position 28: "Time Domain Samplers" (Instrument) MEASURES "wideband waveform" (PhysicalQuantity)
+- classed triple of the record at pool position 31: "information about names of topographic features" (Variable) HAS_TARGET "satellites" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of topographic features" (Variable) HAS_TARGET "planets" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of topographic features" (Variable) HAS_TARGET "planetary ring-gap systems" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of topographic features" (Variable) HAS_TARGET "planetary ring systems" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of albedo features" (Variable) HAS_TARGET "satellites" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of albedo features" (Variable) HAS_TARGET "planets" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of albedo features" (Variable) HAS_TARGET "planetary ring-gap systems" (CelestialBody)
+- classed triple of the record at pool position 31: "information about names of albedo features" (Variable) HAS_TARGET "planetary ring systems" (CelestialBody)
 - classed triple of the record at pool position 34: "OrbView-2 SeaWiFS Global Binned Chlorophyll (CHL) Data, version R2022.0" (Dataset) HAS_MEASUREMENTS_OF "Chlorophyll (CHL)" (PhysicalQuantity)
 - classed triple of the record at pool position 31: "Gateway to Astronaut Photography of Earth" (WebTool) HAS_VARIABLE "information about names of topographic features" (Variable)
 - classed triple of the record at pool position 31: "Gateway to Astronaut Photography of Earth" (WebTool) HAS_VARIABLE "information about names of albedo features" (Variable)
@@ -770,6 +782,8 @@ Checked on 2026-10-31, the notes left for us above. The old (h): the emissivitie
 - classed triple of the record at pool position 54: "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) HAS_VARIABLE "surface-based lifting condensation level" (Variable)
 - classed triple of the record at pool position 54: "surface-based lifting condensation level" (Variable) COMPUTED_FROM "temperature values" (Dataset)
 - classed triple of the record at pool position 54: "surface-based lifting condensation level" (Variable) COMPUTED_FROM "humidity values" (Dataset)
+- classed triple of the record at pool position 54: "temperature values" (Dataset) HAS_MEASUREMENTS_OF "temperature" (PhysicalQuantity)
+- classed triple of the record at pool position 54: "humidity values" (Dataset) HAS_MEASUREMENTS_OF "humidity" (PhysicalQuantity)
 - translation table row: entity class PhysicalQuantity
 - translation table row: predicate MEASURES
 - translation table row: predicate PROVIDES
@@ -997,6 +1011,7 @@ Checked on 2026-10-31, the old (c): neither of NASA's vocabularies makes a field
 - classed triple of the record at pool position 4: "Aqua" (Platform) LAUNCHED_BY_PARTY "NASA" (Organization)
 - classed triple of the record at pool position 4: "Aqua" (Platform) LAUNCHED_ON "May 4, 2002" (Time)
 - classed triple of the record at pool position 4: "JPL" (Organization) OBTAINS_DATA_FROM "NASA Ocean Biology Processing Group (OBPG)" (Organization)
+- classed triple of the record at pool position 4: "Earth Observation Satellites (EOS)" (Platform) HAS_TARGET "Earth" (CelestialBody)
 - classed triple of the record at pool position 5: "DAWN GRAND MAP VESTA FAST NEUTRON RESIDUAL V1.0" (Dataset) ACQUIRED_BY_INSTRUMENT "GRaND" (Instrument)
 - classed triple of the record at pool position 5: "GRaND epithermal neutron map" (Dataset) ACQUIRED_BY_INSTRUMENT "GRaND" (Instrument)
 - classed triple of the record at pool position 5: "DAWN GRAND MAP VESTA FAST NEUTRON RESIDUAL V1.0" (Dataset) ACQUIRED_BY_INSTRUMENT "GRaND plus Z boron loaded sensor" (Instrument)
@@ -1134,7 +1149,10 @@ Checked on 2026-10-31, the old (c): neither of NASA's vocabularies makes a field
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the atmospheric composition of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the climate implications of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand aerosol radiative forcing from climate perturbations" (Purpose)
-- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone, aerosols, mercury, and halogens" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on aerosols" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on mercury" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on halogens" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from aircraft related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from satellites related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_TARGET "earth" (CelestialBody)
@@ -1386,6 +1404,7 @@ Added on 2026-10-31, for the expert's (a) (the research of 2026-10-31): the reco
 - classed triple of the record at pool position 13: "ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP020 RDR-INFLDSTR V1.0" (Dataset) HAS_TIME_SPAN "from 2015-08-25T23:25:00.000 to 2015-09-22T23:24:59.000" (Time)
 - classed triple of the record at pool position 4: "MODIS Aqua Level 3 SST MID-IR 8 Day 4km Nighttime V2019.0" (Dataset) PRODUCED_USING_ALGORITHM "Average" (Algorithm)
 - classed triple of the record at pool position 9: "EDR (raw) sensor data" (Dataset) HAS_MISSION_PHASE "encounter" (MissionPhase)
+- classed triple of the record at pool position 13: "September 2019 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "September 2019" (Time)
 - classed triple of the record at pool position 15: "Solar Orbiter Ephemeris, Heliocentric Trajectories, Heliographic, Heliographic Inertial, and Solar Ecliptic Coordinates, HelioWeb, Daily Data" (Dataset) HAS_TEMPORAL_RESOLUTION "Daily" (TemporalResolution)
 - classed triple of the record at pool position 18: "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_TEMPORAL_RESOLUTION "Daily" (TemporalResolution)
 - classed triple of the record at pool position 19: "BARREL 4G Rate Counter (RCNT) NaI Scintillator Diagnostics, Level 2, 4 s Data" (Dataset) HAS_TEMPORAL_RESOLUTION "4 s" (TemporalResolution)
@@ -1402,6 +1421,7 @@ Added on 2026-10-31, for the expert's (a) (the research of 2026-10-31): the reco
 - classed triple of the record at pool position 30: "seventh mission extension" (MissionPhase) HAS_TIME_SPAN "January 1, 2019 - December 31, 2020" (Time)
 - classed triple of the record at pool position 34: "SeaWiFS" (Instrument) HAS_TIME_SPAN "from September 1997 until December 2010" (Time)
 - classed triple of the record at pool position 37: "ROSETTA-ORBITER 67P OSINAC 4 ESC3-MTP019 RDR-INFLDSTR V1.0" (Dataset) HAS_TIME_SPAN "from 2015-07-28T23:25:00.000 to 2015-08-25T23:24:59.000" (Time)
+- classed triple of the record at pool position 37: "September 2019 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "September 2019" (Time)
 - classed triple of the record at pool position 39: "COMET ESCORT 4" (MissionPhase) HAS_TIME_SPAN "2015-10-22 to 2015-12-31" (Time)
 - classed triple of the record at pool position 39: "ROSETTA-ORBITER 67P RSI 1/2/3 COMET ESCORT 4 1228 V1.0" (Dataset) HAS_TIME_SPAN "2015-12-02T04:59:05.000 to 2015-12-02T12:12:10.000" (Time)
 - classed triple of the record at pool position 40: "field tests" (Task) HAS_TIME_SPAN "2006" (Time)
@@ -1421,6 +1441,7 @@ Added on 2026-10-31, for the expert's (a) (the research of 2026-10-31): the reco
 - classed triple of the record at pool position 54: "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) HAS_TIME_SPAN "1994" (Time)
 - classed triple of the record at pool position 54: "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) HAS_TIME_SPAN "1996" (Time)
 - classed triple of the record at pool position 55: "ROSETTA-ORBITER 67P OSIWAC 4 ESC2-MTP015 RDR-REFLECT V1.0" (Dataset) HAS_TIME_SPAN "from 2015-04-08T11:25:00.000 to 2015-05-05T23:24:59.000" (Time)
+- classed triple of the record at pool position 55: "October 2018 PSA/PDS external peer review" (Task) HAS_TIME_SPAN "October 2018" (Time)
 - translation table row: entity class Frequency
 - translation table row: predicate HAS_TIME_RESOLUTION
 - translation table row: predicate HAS_DURATION
@@ -2110,7 +2131,10 @@ Withdrawn on 2026-10-31: settled, so it is no longer asked of the experts; kept 
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the atmospheric composition of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the climate implications of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand aerosol radiative forcing from climate perturbations" (Purpose)
-- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone, aerosols, mercury, and halogens" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on aerosols" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on mercury" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on halogens" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from aircraft related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from satellites related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "spring deployment" (Campaign) HAS_PURPOSE "explore arctic haze" (Purpose)
@@ -2260,7 +2284,6 @@ Checked on 2026-10-31, against part of the reason for Technique (docs/improvemen
 - record at pool position 48: 58210ae6-8fa8-4552-a52e-436cd3433c3d
 - classed triple of the record at pool position 1: "ROSETTA-ORBITER 67P RSI 1/2/3 COMET ESCORT 4 1149 V1.0" (Dataset) USES_TECHNIQUE "Radio Science" (Technique)
 - classed triple of the record at pool position 25: "Sentinel-1 radar observations" (Dataset) USES_TECHNIQUE "radar" (Technique)
-- classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) USES_TECHNIQUE "remote sensing" (Technique)
 - classed triple of the record at pool position 39: "ROSETTA-ORBITER 67P RSI 1/2/3 COMET ESCORT 4 1228 V1.0" (Dataset) USES_TECHNIQUE "Radio Science" (Technique)
 - classed triple of the record at pool position 42: "ROSETTA-ORBITER 67P RSI 1/2/3 PRELANDING 0230 V1.0" (Dataset) USES_TECHNIQUE "Radio Science" (Technique)
 - classed triple of the record at pool position 48: "ROSETTA-ORBITER 67P RSI 1/2/3 COMET ESCORT 2 0728 V1.0" (Dataset) USES_TECHNIQUE "Radio Science" (Technique)
@@ -2407,14 +2430,13 @@ Checked on 2026-10-31, for the expert's (b) (the research of 2026-10-31 on NASA'
 - record at pool position 49: 01432301-e0a8-4138-b1a1-ed57954c5fd6
 - record at pool position 54: 002f1a9d-b125-4908-a75d-4c75fe344438
 - classed triple of the record at pool position 7: "MODIS/Terra Land Surface Temperature/Emissivity Daily L3 Global 1km SIN Grid V006" (Dataset) HAS_SPATIAL_COVERAGE "Global" (SpatialExtent)
-- classed triple of the record at pool position 18: "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "Global" (SpatialExtent)
+- classed triple of the record at pool position 18: "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_SPATIAL_COVERAGE "globe" (SpatialExtent)
 - classed triple of the record at pool position 18: "Climate Modeling Grid (CMG)" (Grid) HAS_SPATIAL_COVERAGE "globe" (SpatialExtent)
 - classed triple of the record at pool position 24: "HIRDLS/Aura Level 3 Geopotential Height 1deg Lat Zonal Fourier Coefficients V007 (H3ZFCGPH)" (Dataset) HAS_SPATIAL_COVERAGE "from -64 to 80 degrees" (SpatialExtent)
 - classed triple of the record at pool position 25: "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) HAS_SPATIAL_COVERAGE "near-global" (SpatialExtent)
 - classed triple of the record at pool position 27: "Heliospheric Imager-1 (HI-1)" (Instrument) HAS_SPATIAL_COVERAGE "from 12 to 84 solar radii" (SpatialExtent)
 - classed triple of the record at pool position 28: "STEREO radio receivers" (Instrument) HAS_SPATIAL_COVERAGE "about 1 Rs to 1 AU" (SpatialExtent)
 - classed triple of the record at pool position 34: "OrbView-2 SeaWiFS Global Binned Chlorophyll (CHL) Data, version R2022.0" (Dataset) HAS_SPATIAL_COVERAGE "Global" (SpatialExtent)
-- classed triple of the record at pool position 43: "VG2 NEP PLS DERIVED RDR ION INBOUND S-WIND 48SEC V1.0" (Dataset) HAS_SPATIAL_COVERAGE "near Neptune" (SpatialExtent)
 - classed triple of the record at pool position 49: "ARCTAS Model Data" (Dataset) HAS_SPATIAL_COVERAGE "flight tracks of the DC-8" (SpatialExtent)
 - classed triple of the record at pool position 49: "ARCTAS Model Data" (Dataset) HAS_SPATIAL_COVERAGE "flight tracks of the P-3B" (SpatialExtent)
 - classed triple of the record at pool position 54: "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) HAS_SPATIAL_COVERAGE "NSA-OJP" (SpatialExtent)
@@ -3515,7 +3537,6 @@ Changed on 2026-11-01: the record "OPERA Dynamic Surface Water Extent from Senti
 - classed triple of the record at pool position 18: "VIIRS/NPP BRDF/Albedo Parameter 3 Band M4 Daily L3 Global 30 ArcSec CMG V002" (Dataset) HAS_IDENTIFIER "VNP43D12" (Identifier)
 - classed triple of the record at pool position 24: "HIRDLS/Aura Level 3 Geopotential Height 1deg Lat Zonal Fourier Coefficients V007 (H3ZFCGPH)" (Dataset) HAS_IDENTIFIER "H3ZFCGPH" (Identifier)
 - classed triple of the record at pool position 25: "OPERA Dynamic Surface Water Extent from Sentinel-1 (Version 1)" (Dataset) ALSO_KNOWN_AS "DSWx-S1" (Dataset)
-- classed triple of the record at pool position 49: "ARCTAS Model Data" (Dataset) HAS_IDENTIFIER "ARCTAS_Model_Data" (Identifier)
 - ground truth schema entry: entity class Identifier
 - ground truth schema entry: predicate HAS_DOI
 - ground truth schema entry: entity class Latency
@@ -3655,6 +3676,7 @@ Checked on 2026-10-31, for (a) and (b): no one NASA list covers the catalog. GCM
 - record at pool position 51: 2445fb91-d303-487f-a07e-6f0d0742c338
 - record at pool position 54: 002f1a9d-b125-4908-a75d-4c75fe344438
 - record at pool position 55: 7c37b7a0-c9d4-49aa-bf26-687a49d4e97f
+- classed triple of the record at pool position 4: "Earth Observation Satellites (EOS)" (Platform) HAS_TARGET "Earth" (CelestialBody)
 - classed triple of the record at pool position 6: "MODIS/Terra+Aqua Land Aerosol Optical Depth Daily L2G Global 1km SIN Grid" (Dataset) ACQUIRED_BY_INSTRUMENT "Moderate Resolution Imaging Spectroradiometer (MODIS)" (Instrument)
 - classed triple of the record at pool position 6: "MODIS/Terra+Aqua Land Aerosol Optical Depth Daily L2G Global 1km SIN Grid" (Dataset) FROM_PLATFORM "Terra" (Platform)
 - classed triple of the record at pool position 6: "MODIS/Terra+Aqua Land Aerosol Optical Depth Daily L2G Global 1km SIN Grid" (Dataset) FROM_PLATFORM "Aqua" (Platform)
@@ -3787,7 +3809,6 @@ Checked on 2026-10-31, for (a) and (b): no one NASA list covers the catalog. GCM
 - classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) PART_OF "STEREO" (Mission)
 - classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_TARGET "Earth" (CelestialBody)
 - classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) ABOARD "STEREO spacecraft" (Platform)
-- classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) USES_TECHNIQUE "remote sensing" (Technique)
 - classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_PURPOSE "observe coronal mass ejections (CMEs)" (Purpose)
 - classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_TARGET "Sun" (CelestialBody)
 - classed triple of the record at pool position 27: "Sun Earth Connection Coronal and Heliospheric Investigations (SECCHI)" (Instrument) HAS_PURPOSE "observe coronal mass ejections (CMEs) in transit outwards to 1 AU" (Purpose)
@@ -3865,6 +3886,8 @@ Checked on 2026-10-31, for (a) and (b): no one NASA list covers the catalog. GCM
 - classed triple of the record at pool position 51: "August 2015 BARREL campaign" (Campaign) COORDINATED_WITH "European Incoherent Scatter Scientific Association, EISCAT, incoherent scatter radar system" (Instrument)
 - classed triple of the record at pool position 51: "2016 campaign" (Campaign) COORDINATED_WITH "European Incoherent Scatter Scientific Association, EISCAT, incoherent scatter radar system" (Instrument)
 - classed triple of the record at pool position 54: "BOREAS TF-08 NSA-OJP and SSA-OBS Ceilometer Data" (Dataset) ACQUIRED_BY_INSTRUMENT "ceilometers" (Instrument)
+- classed triple of the record at pool position 54: "temperature values" (Dataset) HAS_MEASUREMENTS_OF "temperature" (PhysicalQuantity)
+- classed triple of the record at pool position 54: "humidity values" (Dataset) HAS_MEASUREMENTS_OF "humidity" (PhysicalQuantity)
 - classed triple of the record at pool position 55: "ROSETTA-ORBITER 67P OSIWAC 4 ESC2-MTP015 RDR-REFLECT V1.0" (Dataset) ACQUIRED_BY_INSTRUMENT "OSIRIS Wide Angle Camera" (Instrument)
 - classed triple of the record at pool position 55: "OSIRIS Wide Angle Camera" (Instrument) ABOARD "ROSETTA-ORBITER" (Platform)
 - classed triple of the record at pool position 55: "OSIRIS Wide Angle Camera" (Instrument) PART_OF "OSIRIS" (Instrument)
@@ -3890,7 +3913,10 @@ Checked on 2026-10-31, for (a) and (b): no one NASA list covers the catalog. GCM
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the atmospheric composition of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand the climate implications of boreal forest fires" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand aerosol radiative forcing from climate perturbations" (Purpose)
-- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone, aerosols, mercury, and halogens" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on ozone" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on aerosols" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on mercury" (Purpose)
+- classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "understand chemical processes with a focus on halogens" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from aircraft related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_PURPOSE "develop capabilities for incorporating data from satellites related to pollution and related environmental perturbations in the Arctic into science models" (Purpose)
 - classed triple of the record at pool position 49: "Arctic Research of the Composition of the Troposphere from Aircraft & Satellites (ARCTAS)" (Mission) HAS_TARGET "earth" (CelestialBody)
@@ -4113,7 +4139,7 @@ Withdrawn on 2026-10-31: settled from the field's practice, so it is no longer a
 
 - record at pool position 4: 03a09af3-081e-4db6-9e3b-ea7c0e3138bd
 - classed triple of the record at pool position 4: "Aqua" (Platform) FLIES_IN "A-train" (SatelliteFormation)
-- classed triple of the record at pool position 4: "Earth Observation Satellites (EOS)" (SatelliteFormation) HAS_TARGET "Earth" (CelestialBody)
+- classed triple of the record at pool position 4: "Earth Observation Satellites (EOS)" (Platform) HAS_TARGET "Earth" (CelestialBody)
 - translation table row: entity class Constellation
 - translation table row: predicate MEMBER_OF_CONSTELLATION
 - ground truth schema entry: entity class SatelliteFormation
